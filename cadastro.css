@@ -1,0 +1,10 @@
+/* Cadastro usa as mesmas dimensões do login */
+.card__form{padding-top:32px}
+.card__form h1{margin-bottom:17px}
+.field--nome,.field--email,.field--senha{margin-top:0;margin-bottom:22px}
+.termos{margin-top:0}
+.btn-login{margin-top:14px}
+.ou{margin-top:15px}
+.social{margin-top:13px}
+.cadastro{margin-top:13px}
+.cadastro-aviso{font-size:12px;color:#8b3e09;min-height:13px;margin-top:4px}

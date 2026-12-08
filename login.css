@@ -1,0 +1,86 @@
+/* Tela de Login — composição base 1920 x 1080 */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --laranja: #F97316; --fonte: 'Inter', Arial, sans-serif; --fonte-nav: 'Montserrat', Arial, sans-serif; }
+html { background: #fffaf5; overflow-x: hidden; }
+body {
+  position: relative; width: 100%; overflow-x: hidden;
+  font-family: var(--fonte); color: #000; background: #fffaf5;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+
+/* ---------- Fundo decorativo ---------- */
+.bg-paw { position: absolute; z-index: 0; }
+.bg-paw--tr { right: -60px; top: 50px; width: 300px; height: 300px; transform: rotate(-12deg); }
+.bg-paw--bl { left: -90px; bottom: 60px; width: 340px; height: 340px; transform: rotate(10deg); }
+.bg-wave { position: absolute; z-index: 0; right: 0; bottom: 0; width: 580px; height: 536px; }
+
+header { position: relative; z-index: 5; }
+
+/* Área do login: mantém a escala original (a página usa a mesma escala da Página Inicial) */
+.stage { position: relative; zoom: 0.75; height: 1020px; overflow: hidden; }
+
+/* ---------- Cartão de login ---------- */
+.main { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; justify-content: center; }
+.card-wrap { position: relative; width: 1555px; height: 800px; zoom: 0.92; }
+.dots { position: absolute; left: -136px; width: 91px; height: 6px;
+  background: repeating-linear-gradient(90deg, var(--laranja) 0 6px, transparent 6px 17px); }
+.dots--1 { top: 145px; } .dots--2 { top: 188px; } .dots--3 { top: 232px; }
+
+.card {
+  position: relative; display: flex; width: 100%; height: 100%;
+  background: #fff; border-radius: 42px; overflow: hidden;
+  box-shadow: 9px 11px 6px rgba(0,0,0,.35);
+}
+.card__brand { width: 700px; height: 100%; background: var(--laranja); position: relative; }
+.card__brand img { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -52%); width: 545px; height: auto; }
+
+.card__form { position: relative; flex: 1; padding: 96px 132px 0 117px; }
+.card__form h1 { font-size: 56px; font-weight: 400; line-height: 68px; color: #000; white-space: nowrap; }
+
+.field { position: relative; }
+.field--email { margin-top: 29px; }
+.field--senha { margin-top: 37px; }
+.field label { display: block; font-size: 23px; font-weight: 500; line-height: 28px; color: #000; }
+.field input {
+  display: block; width: 100%; height: 48px; margin-top: 1px; padding: 0 15px;
+  border: 1px solid #d9d9d9; border-radius: 15px; background: #fff;
+  font: 400 18px var(--fonte); color: #222; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.field input::placeholder { color: #cfcfcf; }
+.field input:focus { border-color: var(--laranja); box-shadow: 0 0 0 3px rgba(249,115,22,.15); }
+.field input.is-invalid { border-color: #d93025; }
+
+.erro { position: absolute; left: 2px; top: 100%; margin-top: 3px; font-size: 14px; line-height: 16px; color: #d93025; }
+.erro:empty { display: none; }
+
+.esqueci { display: block; width: fit-content; margin: 9px 0 0 auto; font-size: 18px; line-height: 24px; color: var(--laranja); }
+.esqueci:hover { text-decoration: underline; }
+
+.termos { position: relative; display: flex; align-items: center; gap: 12px; margin-top: 24px; height: 24px; font-size: 16.5px; color: #000; cursor: pointer; }
+.termos input { width: 17px; height: 17px; accent-color: var(--laranja); cursor: pointer; }
+.termos__link { color: var(--laranja); text-decoration: underline; }
+.erro--termos { position: static; display: block; margin: 2px 0 -18px 29px; }
+
+.btn-login {
+  display: block; width: 100%; height: 48px; margin-top: 33px; border: 0; border-radius: 12px; cursor: pointer;
+  background: var(--laranja); color: #fff; font: 600 24px var(--fonte); transition: background .2s, transform .1s;
+}
+.btn-login:hover { background: #ea5f00; }
+.btn-login:active { transform: scale(.99); }
+
+.ou { position: relative; display: flex; align-items: center; gap: 15px; margin-top: 25px; height: 24px; font-size: 19px; }
+.ou::before, .ou::after { content: ""; flex: 1; height: 1px; background: #777; }
+
+.social { display: flex; gap: 33px; margin-top: 25px; }
+.btn-social {
+  flex: 1; height: 48px; display: flex; align-items: center; justify-content: center; gap: 16px;
+  border: 1px solid #d0d0d0; border-radius: 15px; background: #fff; cursor: pointer;
+  font: 500 19px var(--fonte); color: #111; transition: background .2s;
+}
+.btn-social:hover { background: #f6f6f6; }
+.btn-social img { width: 30px; height: 30px; }
+
+.cadastro { margin-top: 30px; text-align: center; font-size: 21px; line-height: 28px; }
+.cadastro a { color: var(--laranja); }
+.cadastro a:hover { text-decoration: underline; }

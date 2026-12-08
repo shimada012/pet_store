@@ -1,0 +1,86 @@
+/* ===== Sobre Nós (v16) — mesmo estilo da Home: laranja, marrom, pêssego e cartões arredondados ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --laranja: #F97316; --laranja-esc: #ea5f00; --marrom: #5A3A22; --pessego: #FFD2B0; --creme: #fffaf5;
+  --fonte-titulo: 'Lilita One', 'Arial Rounded MT Bold', 'Arial Black', sans-serif;
+  --fonte: 'Montserrat', Arial, sans-serif;
+}
+html { background: var(--creme); }
+body { font-family: var(--fonte); color: #222; background: var(--creme); overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+footer { position: relative; z-index: 2; margin-top: 0; }
+
+/* ---------- Topo laranja ---------- */
+.sobre-hero { position: relative; overflow: hidden; background: var(--laranja); color: #fff; text-align: center; padding: 74px 24px 120px; }
+.sobre-hero__forma { position: absolute; width: 200px; height: auto; }
+.sobre-hero__forma--tl { left: 0; top: 0; transform: rotate(180deg); }
+.sobre-hero__forma--br { right: 0; bottom: 0; }
+.sobre-hero__in { position: relative; max-width: 720px; margin: 0 auto; }
+.sobre-hero__eyebrow { display: block; font-size: 13px; font-weight: 700; letter-spacing: 3px; opacity: .92; }
+.sobre-hero h1 { margin: 10px 0 14px; font: 400 76px/1 var(--fonte-titulo); letter-spacing: -.5px; }
+.sobre-hero p { color: #fff; font-size: 19px; line-height: 1.55; font-weight: 500; }
+
+/* ---------- Destaques (faixa sobreposta ao topo) ---------- */
+.destaques {
+  position: relative; z-index: 3; max-width: 1040px; margin: -62px auto 0; padding: 0 24px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.destaque { display: flex; align-items: center; gap: 14px; padding: 20px 22px; background: #fff; border: 1px solid #f3e2d3; border-radius: 20px; box-shadow: 0 10px 24px rgba(160,80,20,.12); }
+.destaque__ico { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: #ffe9d6; color: var(--laranja); }
+.destaque__ico svg { width: 26px; height: 26px; }
+.destaque strong { display: block; font-size: 17px; font-weight: 700; color: #38271d; }
+.destaque span:not(.destaque__ico) { display: block; margin-top: 2px; font-size: 13px; line-height: 1.4; color: #6b5a4e; }
+
+/* ---------- Conteúdo ---------- */
+.sobre__in { max-width: 1120px; margin: 0 auto; padding: 72px 24px 90px; display: flex; flex-direction: column; gap: 84px; }
+
+.rotulo { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #c65b0b; }
+.rotulo svg { width: 18px; height: 18px; color: var(--laranja); }
+h2 { margin: 10px 0 14px; font: 400 44px/1.1 var(--fonte-titulo); color: var(--laranja); }
+p { font-size: 17px; line-height: 1.7; color: #3a2d25; }
+
+.historia { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 64px; }
+.historia--inversa .historia__img { order: 2; }
+.historia__img img { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 14px 34px rgba(160,80,20,.2); }
+.historia__img--solto img { box-shadow: none; border-radius: 0; max-width: 340px; margin: 0 auto; mix-blend-mode: multiply; }
+
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; height: 46px; padding: 0 28px; margin-top: 22px; border-radius: 23px;
+  background: var(--marrom); color: #fff; font: 600 16px var(--fonte); transition: background .2s, transform .2s;
+}
+.botao:hover { background: #46291a; transform: translateY(-2px); }
+.botao--claro { margin-top: 0; background: #fff; color: var(--laranja-esc); flex: none; }
+.botao--claro:hover { background: #fff1e6; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; list-style: none; }
+.chips li { padding: 8px 18px; border-radius: 999px; background: var(--pessego); color: #5a2d0c; font-size: 14px; font-weight: 600; }
+
+/* Diferencial em cartão branco */
+.diferencial { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 56px; padding: 44px; background: #fff; border-radius: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.1); }
+.diferencial__img img { width: 100%; height: auto; border-radius: 22px; }
+.valores { display: grid; gap: 12px; margin-top: 22px; }
+.valor { display: flex; align-items: center; gap: 14px; padding: 12px 16px; background: var(--creme); border: 1px solid #f3e2d3; border-radius: 16px; }
+.valor__ico { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--laranja); color: #fff; }
+.valor__ico svg { width: 22px; height: 22px; }
+.valor strong { display: block; font-size: 15px; font-weight: 700; color: #38271d; }
+.valor span:not(.valor__ico) { display: block; font-size: 13px; color: #6b5a4e; }
+
+/* Chamada final */
+.chamada { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 40px 48px; background: var(--laranja); color: #fff; border-radius: 28px; box-shadow: 0 10px 26px rgba(249,115,22,.3); }
+.chamada h2 { margin: 0 0 8px; color: #fff; font-size: 38px; }
+.chamada p { color: #fff; font-weight: 500; max-width: 560px; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+  .sobre-hero { padding: 52px 20px 100px; }
+  .sobre-hero h1 { font-size: 52px; }
+  .sobre-hero p { font-size: 16px; }
+  .destaques { grid-template-columns: 1fr; margin-top: -54px; }
+  .sobre__in { padding: 48px 18px 64px; gap: 56px; }
+  h2 { font-size: 34px; }
+  .historia, .diferencial { grid-template-columns: 1fr; gap: 28px; }
+  .historia--inversa .historia__img { order: 0; }
+  .diferencial { padding: 24px 20px; }
+  .chamada { flex-direction: column; align-items: flex-start; padding: 30px 24px; }
+}

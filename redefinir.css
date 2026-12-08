@@ -1,0 +1,24 @@
+/* Redefinir senha / Nova senha — usa o cartão do login (login.css + auth-layout.css) e só ajusta o formulário */
+.card__form--redef { display: flex; flex-direction: column; justify-content: center; padding: 30px 68px 40px 78px; font-family: 'Inter', Arial, sans-serif; }
+.card__form--redef h1 { margin: 0; font: 400 34px/42px 'Inter', Arial, sans-serif; white-space: normal; }
+.redef__sub { margin: 8px 0 0; max-width: 360px; font: 400 13px/1.45 'Poppins', 'Inter', Arial, sans-serif; color: #a3a3a3; }
+
+.card__form--redef .field--email { margin-top: 24px; }
+.card__form--redef .field--senha { margin-top: 20px; }
+.card__form--redef .field label { font: 500 15px/22px 'Inter', Arial, sans-serif; }
+.card__form--redef .field input { height: 44px; margin-top: 4px; padding: 0 14px; border-radius: 12px; font-size: 14px; }
+.card__form--redef .field input::placeholder { color: #c4c4c4; font-size: 13px; }
+
+.redef__status { min-height: 18px; margin: 18px 0 -8px; font: 500 12.5px/1.4 'Inter', Arial, sans-serif; }
+.redef__status.is-ok { color: #1b8a4a; }
+.redef__status.is-erro { color: #d93025; }
+.redef__status:empty { min-height: 0; margin: 10px 0 0; }
+
+.card__form--redef .btn-login { height: 46px; margin-top: 16px; border-radius: 10px; font: 600 16px 'Inter', Arial, sans-serif; }
+.card__form--redef .btn-login:disabled { opacity: .65; cursor: default; }
+.redef__link { display: flex; align-items: center; justify-content: center; margin-top: 24px; text-decoration: none; }
+.card__form--redef .ou { margin-top: 14px; height: 18px; font-size: 12px; }
+.card__form--redef .ou::before, .card__form--redef .ou::after { background: #555; }
+.card__form--redef .cadastro { margin-top: 10px; font: 400 12.5px/18px 'Poppins', 'Inter', Arial, sans-serif; }
+
+@media (max-width: 1290px) { .card__form--redef { padding: 30px 40px 40px 44px; } }

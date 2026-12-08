@@ -1,0 +1,5 @@
+# Pasta das fotos de perfil: só imagens são servidas, nada é executado
+<FilesMatch "\.(?i:php|phtml|phar|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI

@@ -1,0 +1,56 @@
+/* Página Contato — PetStore */
+*, *::before, *::after { box-sizing: border-box; }
+:root { --laranja: #F97316; --laranja-esc: #ea5f00; --erro: #d93025; }
+html { background: #fcfcfc; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font-family: 'Montserrat', Arial, sans-serif; color: #000; background: #fcfcfc; }
+footer { margin-top: auto; }
+
+.contato {
+  width: 100%; max-width: 1140px; margin: 0 auto; padding: 88px 24px 100px;
+  display: grid; grid-template-columns: minmax(0, 422px) minmax(0, 558px); justify-content: space-between; align-items: start; gap: 40px;
+}
+
+.contato__form h1 { margin: 0; font: 400 52px/1.1 'Lilita One', 'Montserrat', sans-serif; color: var(--laranja); }
+.contato__sub { margin: 14px 0 28px; font-size: 21px; line-height: 1.4; font-weight: 500; }
+
+.campo { position: relative; margin-bottom: 28px; }
+.campo label { display: block; margin-bottom: 6px; font: 500 17px/1.3 'Inter', 'Montserrat', Arial, sans-serif; }
+.campo input, .campo textarea {
+  display: block; width: 100%; padding: 0 14px; border: 2px solid #e1e1e1; border-radius: 12px; background: #fff;
+  font: 400 16px 'Inter', 'Montserrat', Arial, sans-serif; color: #222; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.campo input { height: 46px; }
+.campo textarea { height: 180px; padding: 12px 14px; resize: vertical; min-height: 110px; line-height: 1.4; }
+.campo input::placeholder, .campo textarea::placeholder { color: #a5a5a5; }
+.campo input:focus, .campo textarea:focus { border-color: var(--laranja); box-shadow: 0 0 0 3px rgba(249,115,22,.15); }
+.campo.is-invalido input, .campo.is-invalido textarea { border-color: var(--erro); }
+.campo--ultimo { margin-bottom: 14px; }
+.erro { position: absolute; left: 2px; top: 100%; margin-top: 2px; font-size: 12px; line-height: 14px; color: var(--erro); }
+.erro:empty { display: none; }
+
+.armadilha { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.contato__status { min-height: 20px; margin: 10px 0 8px; font-size: 14px; font-weight: 500; }
+.contato__status:empty { min-height: 0; margin: 0; }
+.contato__status.is-ok { color: #1b8a4a; }
+.contato__status.is-erro { color: var(--erro); }
+
+.contato__btn {
+  display: block; margin-left: auto; height: 52px; padding: 0 20px; min-width: 180px; border: 0; border-radius: 24px; cursor: pointer;
+  background: var(--laranja); color: #fff; font: 500 17px 'Inter', 'Montserrat', Arial, sans-serif; transition: background .2s, transform .1s;
+}
+.contato__btn:hover { background: var(--laranja-esc); }
+.contato__btn:active { transform: scale(.98); }
+.contato__btn:disabled { opacity: .65; cursor: default; }
+.contato__btn:focus-visible { outline: 3px solid rgba(249,115,22,.4); outline-offset: 2px; }
+
+.contato__img { margin: 0; padding-top: 8px; }
+.contato__img img { display: block; width: 100%; aspect-ratio: 558 / 602; object-fit: cover; border-radius: 24px; }
+
+@media (max-width: 900px) {
+  .contato { grid-template-columns: minmax(0, 1fr); padding: 48px 20px 64px; gap: 36px; }
+  .contato__form h1 { font-size: 40px; }
+  .contato__sub { font-size: 18px; }
+  .contato__img { order: 2; padding-top: 0; }
+  .contato__img img { aspect-ratio: 4 / 3; }
+}
